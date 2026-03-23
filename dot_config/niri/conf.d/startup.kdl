@@ -1,0 +1,30 @@
+// Start waybar
+spawn-sh-at-startup "dbus-launch waybar"
+
+// Start the foot terminal server
+spawn-sh-at-startup "foot -s"
+
+// Start swww and set the wallpaper
+spawn-sh-at-startup "swww-daemon && swww img ~/wallpaper.png "
+
+// Start pipewire
+spawn-sh-at-startup "gentoo-pipewire-launcher"
+
+// Start polkit
+spawn-at-startup "/usr/libexec/polkit-mate-authentication-agent-1"
+
+// Start XWayland-Sattelite
+spawn-at-startup "xwayland-satellite"
+
+// Start genconfig
+spawn-sh-at-startup "~/.local/bin/niri-genconfig daemon"
+
+// Start swaync
+spawn-at-startup "swaync"
+
+//start hypridle
+spawn-at-startup "hypridle"
+
+//hiii
+//byee
+//hyeeeeee

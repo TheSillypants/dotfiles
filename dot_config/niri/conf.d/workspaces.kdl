@@ -1,0 +1,3 @@
+[workspaces]
+dmenu_command = "rofi -dmenu"
+task_delay = 0.8
